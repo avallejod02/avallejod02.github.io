@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript</title>
+   <link rel="stylesheet" href="../css/JavaScript.css"> 
+
+
+</head>
+<body>
+    <h1>Ejercicios de JavaScript</h1>
+
+    <!-- Saludo -->
+    <p id="saludo">Hola, buenos días</p>
+    <button type="button" onclick="document.getElementById('saludo').innerHTML = 'Hoy vamos hacer ejercicios de JavaScript';">
+        Cambiar saludo
+    </button> <br>
+
+    <!-- Caras -->
+    <img id="carasosa" src="../img/carasosa.png" alt="carasosa" style="width:100px"> <br>
+    <button onclick="document.getElementById('carasosa').src='../img/carafeliz.png'">Cara feliz</button>
+    <button onclick="document.getElementById('carasosa').src='../img/caratriste.png'">Cara triste</button>
+    <button onclick="document.getElementById('carasosa').src='../img/carasosa.png'">Cara sosa</button> <br>
+     <!-- Otra manera-->
+        <!--<img class="tamaño" id="sosa" src="img/carasosa.png"><br>
+        <img class="tamaño" id="feliz" src="img/carafeliz.png" hidden>
+        <img class="tamaño" id="triste" src="img/caratriste.png" hidden>
+
+    <button onclick="document.getElementById('sosa').hidden = true;
+                        document.getElementById('feliz').hidden = false;
+                        document.getElementById('triste').hidden = true;
+                    ">Cara feliz</button>
+
+    <button onclick="document.getElementById('sosa').hidden = true;
+                        document.getElementById('feliz').hidden = true;
+                        document.getElementById('triste').hidden = false;
+                    ">Cara triste</button>
+
+    <button onclick="document.getElementById('sosa').hidden = false;
+                        document.getElementById('feliz').hidden = true;
+                        document.getElementById('triste').hidden = true;
+                    ">Cara sosa</button> <br>-->
+
+
+
+    <!-- Modo claro -->
+    <button onclick="document.body.classList.remove('dark')">
+    <img src="../img/SOL.png" alt="sol" width="40">
+    </button>
+
+    <!-- Modo oscuro -->
+    <button onclick="document.body.classList.add('dark')">
+    <img src="../img/LUNA.png" alt="luna" width="40">
+    </button><br>
+
+    <!-- Árbol -->
+    <img src="../img/Arbol.jpg"id="arbol" alt="arbol" style="width:100px"> <br>
+    <button onclick="
+        const arbol = document.getElementById('arbol');
+        arbol.hidden = !arbol.hidden; /* Alterna la visibilidad (true/false) */
+        this.innerHTML = arbol.hidden ? 'Mostrar árbol' : 'Quitar árbol'; /* Cambia el texto */
+    ">Quitar árbol</button> <br>
+
+    <!-- En lugar de ocultar con hidden, quiero hacerlo con display -->
+
+
+    <!-- Distinto boton Árbol -->
+    <img src="../img/arbolHP.jpeg"id="arbolHP" style="width:100px"> <br>
+    <button onclick="document.getElementById('arbolHP').style.display='none'">Desaparecer</button>
+    <button onclick="document.getElementById('arbolHP').style.display='block'">Aparecer</button>
+
+    <p class="parrafo1">El DOM (Modelo de Objetos del Documento , Modelo de Objetos del Documento)es una interfaz de programación que representa el contenido de una página web (HTML o XML) como una estructura de árbol de objetos. Funciona como un puente entre el código de un documento y el script que se está ejecutando, permitiendo que el código manipule el contenido, la estructura y el estilo de la página en tiempo real, como por ejemplo, para modificar elementos, agregar o eliminar contenido, y responder a eventos del usuario</p>
+
+    <p>JavaScript es un lenguaje de programación que se utiliza principalmente para crear páginas web dinámicas e interactivas. Trabaja junto con HTML y CSS para añadir funcionalidades como animaciones, juegos, validación de formularios y la carga de contenido sin recargar la página. Además, su versatilidad le permite ser usado también en el lado del servidor (backend) y para el desarrollo de aplicaciones. </p>
+
+    <!-- Cambiar el color al párrafo-->
+    <button onclick="document.getElementsByTagName('p')[0].style.color='red';
+                     document.getElementsByTagName('p')[1].style.color='red'
+                     document.getElementsByTagName('p')[2].style.color='red'">
+                    Cambiar color del primer párrafo a rojo
+    </button>
+
+    <p><pre class="pre">Cada etiqueta HTML (como &lt;body &gt;, &lt;h1 &gt;, &lt;div &gt;, &lt;p &gt;) se convierte en un objeto, o nodo, dentro del árbol.
+        Atributos: Los atributos de las etiquetas (id, class, src, etc.) también se representan como nodos.
+        Contenido de texto: El texto dentro de las etiquetas también es un nodo.</pre> 
+        <pre class="pre"> ¿Para qué sirve?
+        El DOM actúa como un puente entre la página web estática y el código de programación, permitiendo que los desarrolladores:
+        Modifiquen el contenido: Actualicen textos o imágenes sin recargar la página.
+        Cambien la estructura: Añadan, eliminen o reordenen elementos HTML.
+        Alteran el estilo: Cambien las propiedades CSS para modificar la apariencia de los elementos.
+        Manejen eventos: Reaccionen a las interacciones del usuario, como clics en botones o entradas de texto. </pre>
+        <pre class="pre">Ejemplo de manipulación del DOM
+        Imagina un documento HTML simple:</pre>
+        html<br>
+        &lt;!DOCTYPE html &gt; <br>
+        &lt;html &gt;<br>
+        &lt;head &gt;<br>
+        &lt;title&gt;Mi página web&lt;/title &gt;<br>
+        &lt;/head &gt;<br>
+        &lt;body &gt;<br>
+        &lt;h1 id="titulo"&gt;Hola, mundo&lt;/h1 &gt;<br>
+        &lt;button onclick="document.getElementById('titulo').innerHTML = '¡Bienvenido a mi página web!';"&gt;Cambiar título&lt;/button &gt;<br>
+        &lt;/body &gt;<br>
+        &lt;/html &gt;<br>
+        Usa el código con precaución.<br>
+    </p>
+   
+    <!--getElementsByTagName: devuelve una colección de elementos, accederé a cada elemento en función de su posición-->
+    <button onclick="
+
+    /* todo sin constante
+        document.getElementsByTagName ('p')[0].style.color='green';
+        document.getElementsByTagName ('p')[0].style.fontSize='15px';
+        document.getElementsByTagName ('p')[0].style.fontWeight='bold'; /*negrita, CSS: font-weight: bold;
+        document.getElementsByTagName ('p')[0].style.fontStyle='italic'; /*cursiva, CSS: font-style: italic;
+    */
+
+            /*declaro la constante parrafo0*/
+        const parrafo0 = document.getElementsByTagName ('p')[0];
+        parrafo0.style.color='green';
+        parrafo0.style.fontSize='15px';
+        parrafo0.style.fontWeight='bold';
+        parrafo0.style.fontStyle='italic';
+
+
+        /*aplicar estilos con una clase, aplica una clase eliminando las clases anteriores document.
+        document.getElementsByTagName ('p')[1].className='clase-coleccion'; */
+
+        document.getElementsByTagName ('p')[1].className=('clase-coleccion');
+
+        "> Cambia el primer párrafo</button>
+
+    <button onclick="cambiarEstilosGlobales()">Cambia el aspecto de todos los párrafos</button>
+
+    <script>
+        function cambiarEstilosGlobales() {
+        // Selecciona TODOS los elementos <p> y los guarda en una lista (NodeList)
+            const parrafos = document.querySelectorAll('p');
+
+        // Itera sobre cada elemento individualmente para aplicar los estilos
+            parrafos.forEach(parrafo => {
+            parrafo.style.color = 'blue';
+            parrafo.style.fontSize = '15px';
+            parrafo.style.fontWeight = 'bold';
+            parrafo.style.fontStyle = 'italic';
+            });
+        }   
+    </script>
+
+</body>
+</html>

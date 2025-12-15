@@ -1,0 +1,87 @@
+/* Estilos CSS para una apariencia profesional y legible */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            background-color: #f4f7f6; /* Un fondo gris muy claro */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Contenedor principal para el contenido */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto; /* Centrado y con espacio */
+            padding: 2.5rem;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+            border: 1px solid #ddd;
+        }
+
+        /* Título principal */
+        h1 {
+            color: #0056b3; /* Azul profesional */
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 2.2rem;
+        }
+
+        /* Títulos de sección */
+        h2 {
+            color: #004a99; /* Azul más oscuro */
+            margin-top: 2.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            font-size: 1.6rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        /* Estilo para las listas */
+        ul {
+            list-style-type: none; /* Quitamos los puntos por defecto */
+            padding-left: 0;
+        }
+
+        /* Estilo para los ítems de la lista */
+        li {
+            background-color: #f9f9f9; /* Fondo ligero para cada ítem */
+            border: 1px solid #eee;
+            border-left: 5px solid #0056b3; /* Barra de acento azul */
+            border-radius: 5px;
+            padding: 1.2rem 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Estilo para el texto en negrita (keywords) */
+        strong {
+            color: #003366; /* Azul muy oscuro para énfasis */
+        }
+
+        /* Estilo para párrafos dentro de un ítem de lista (ej. "Consecuencias") */
+        li p {
+            margin-top: 0.8rem;
+            margin-bottom: 0;
+            font-size: 0.95em;
+        }
+
+        /* Adaptación para pantallas pequeñas (móviles) */
+        @media (max-width: 768px) {
+            .container {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+        }

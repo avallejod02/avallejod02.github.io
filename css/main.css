@@ -1,0 +1,252 @@
+/* RESET Y FUENTE */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Code Pro', monospace;
+}
+
+/* VARIABLES DE COLOR */
+:root{
+    --principal: #ff8c69;
+    --secundario: #ffe4c4;
+    --fondo: #f9f9f9;
+    --verde: #8fbc8f;
+    --claro: #ffffff;
+    --texto: #333;
+}
+
+/* HEADER */
+.header{
+    display: flex;
+    background: linear-gradient(135deg, var(--principal), #ffb199);
+    width: 100vw;
+    height: 10vh;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.imagen{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 3px solid white;
+}
+
+.h1{
+    font-size: 2.2em;
+    letter-spacing: 2px;
+}
+
+/* NAV */
+.nav{
+    display: flex;
+    background-color: var(--secundario);
+    width: 100vw;
+    height: 7vh;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.a{
+    text-decoration: none;
+    color: var(--texto);
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--principal);
+    transition: width 0.3s ease;
+}
+
+.a:hover{
+    color: var(--principal);
+}
+
+.a:hover::after{
+    width: 100%;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.cuadrados{
+    display: flex;
+    width: 100vw;
+    height: 70vh;
+    background-color: var(--fondo);
+}
+
+/* ASIDE */
+.aside{
+    background-color: var(--verde);
+    width: 40vw;
+    height: 60vh;
+    margin: 2%;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* MAPA */
+.maps{
+    width: 85%;
+    height: 35vh;
+    margin: 15px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* MAIN */
+.main{
+    background-color: var(--claro);
+    width: 55vw;
+    height: 60vh;
+    margin: 2%;
+    border-radius: 15px;
+    padding: 20px;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* DETAILS */
+.details{
+    background-color: #fff7e6;
+    border-left: 5px solid var(--principal);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.details:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.summary{
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    color: var(--texto);
+}
+
+/* BOTÓN FECHA Y HORA */
+.fechayhora{
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, var(--principal), #ffb199);
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fechayhora:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.parrafechayhora{
+    margin-top: 10px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--texto);
+}
+
+/* FOOTER */
+.footer{
+    background: linear-gradient(135deg, var(--principal), #ffb199);
+    width: 100vw;
+    height: 17vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+/* GOOGLE TRANSLATE */
+.translate{
+    margin-bottom: 15px;
+}
+/* REDES Y MODO OSCURO */
+.top-right{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.top-right a{
+    text-decoration: none;
+    font-size: 1.4em;
+    transition: transform 0.3s ease;
+}
+
+.top-right a:hover{
+    transform: scale(1.2);
+}
+
+#modoBtn{
+    background: none;
+    border: none;
+    font-size: 1.4em;
+    cursor: pointer;
+}
+/* MODO OSCURO */
+body.dark{
+    background-color: #1e1e1e;
+    color: #eaeaea;
+}
+
+body.dark .header,
+body.dark .footer{
+    background: linear-gradient(135deg, #333, #555);
+}
+
+body.dark .nav{
+    background-color: #2c2c2c;
+}
+
+body.dark .a{
+    color: #eaeaea;
+}
+
+body.dark .main,
+body.dark .aside{
+    background-color: #2a2a2a;
+}
+
+body.dark .details{
+    background-color: #333;
+    border-left-color: #ff8c69;
+}
+
+body.dark .fechayhora{
+    background: linear-gradient(135deg, #444, #666);
+}
+
+
